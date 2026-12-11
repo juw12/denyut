@@ -1,4 +1,4 @@
-"""Shaded previews of the Denyut model (numpy z-buffer, no GPU). Run: python render_views.py
+"""Shaded previews of the Thrum model (numpy z-buffer, no GPU). Run: python render_views.py
 
 Same renderer idea as juw12/pocket-pet clink/cad/render_views.py.
 """
@@ -132,16 +132,16 @@ def main():
 
     # 1. as worn: pod in the cradle, seen from above
     worn = [(bottom_tris, colors["bottom_shell"]), (top_tris, colors["top_shell"]), (cradle_tris, colors["cradle"])]
-    plt.imsave(out_dir / "denyut_top.png", render(worn, azimuth=-55, elevation=32))
+    plt.imsave(out_dir / "thrum_top.png", render(worn, azimuth=-55, elevation=32))
 
     # 2. skin side: sensor boss, window, optics, pins (model turned over)
     turn = np.array([1.0, -1.0, -1.0])
     under = [(tris * turn, rgb) for tris, rgb in worn + part_items(skin_side)]
-    plt.imsave(out_dir / "denyut_skin_side.png", render(under, azimuth=-55, elevation=38))
+    plt.imsave(out_dir / "thrum_skin_side.png", render(under, azimuth=-55, elevation=38))
 
     # 3. inside: top shell and cradle removed
     inside = [(bottom_tris, colors["bottom_shell"])] + part_items()
-    plt.imsave(out_dir / "denyut_inside.png", render(inside, azimuth=-62, elevation=42))
+    plt.imsave(out_dir / "thrum_inside.png", render(inside, azimuth=-62, elevation=42))
 
     # 4. exploded along Z
     gap = 7.0
@@ -158,7 +158,7 @@ def main():
     exploded = [(cradle_tris + np.array([0, 0, -2 * gap]), colors["cradle"]), (bottom_tris, colors["bottom_shell"])]
     exploded += part_items(lift=level)
     exploded.append((top_tris + np.array([0, 0, 3 * gap]), colors["top_shell"]))
-    plt.imsave(out_dir / "denyut_exploded.png", render(exploded, azimuth=-58, elevation=20, size=(1000, 1200)))
+    plt.imsave(out_dir / "thrum_exploded.png", render(exploded, azimuth=-58, elevation=20, size=(1000, 1200)))
     print("renders written")
 
 

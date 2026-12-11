@@ -1,4 +1,4 @@
-# Denyut (working name) - a screenless health band, with WHOOP as the bar to beat
+# Thrum (working name) - a screenless health band, with WHOOP as the bar to beat
 
 Status: concept brief, 11 Dec 2026. Nothing here is built or tested. Currents, cell size and
 price are engineering estimates to be checked against datasheets and a costed BOM.
@@ -28,7 +28,7 @@ Sources: Tom's Guide, Live Science, Wareable, The Verge, Android Police reviews 
 
 The no-subscription gap is already being filled: Amazfit Helio Strap (about 100 USD, about 10 days,
 20 g), Polar Loop (about 200 USD, about 8 days), Garmin Index Sleep Monitor (about 170 USD).
-So "no subscription" alone is not enough. Denyut has to win on accuracy and openness as well.
+So "no subscription" alone is not enough. Thrum has to win on accuracy and openness as well.
 
 ## 3. Product definition
 

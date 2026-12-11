@@ -1,6 +1,6 @@
-# Denyut CAD
+# Thrum CAD
 
-Parametric model of the Denyut pod, its internal parts and the band cradle, built the way the
+Parametric model of the Thrum pod, its internal parts and the band cradle, built the way the
 pocket pet shell was built (juw12/pocket-pet, `clink/cad/build_pet.py`): one Python script
 on OpenCascade, every dimension in `PARAMS`, automatic checks, STEP and STL out.
 
@@ -11,7 +11,7 @@ on OpenCascade, every dimension in `PARAMS`, automatic checks, STEP and STL out.
     $PY build_band.py      # model + 26 checks -> out/*.step, out/*_print.stl, out/check_report.json, out/form3_print_plan.json
     $PY verify_band.py     # breaks the model on purpose and resizes it -> out/verify_report.json
     $PY check_stl.py       # print files closed, one piece, right volume -> out/stl_report.json
-    $PY render_views.py    # out/denyut_*.png
+    $PY render_views.py    # out/thrum_*.png
 
 On another computer: `pip install cadquery-ocp-novtk numpy matplotlib`.
 

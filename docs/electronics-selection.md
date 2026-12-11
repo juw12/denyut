@@ -1,4 +1,4 @@
-# Denyut - chip selection and power budget, revision 2
+# Thrum - chip selection and power budget, revision 2
 
 11 Dec 2026. Follows `concept-brief.md` in this folder and replaces its section 5.
 Still a paper design: nothing is built, measured or costed.

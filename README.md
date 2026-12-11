@@ -1,4 +1,4 @@
-# Denyut (working name)
+# Thrum (working name)
 
 A design for a health band with no screen: a pod of 34.0 x 23.0 x 8.9 mm that reads heart rate, blood oxygen,
 skin temperature and motion, worn on the upper arm first and on the wrist second, with no membership. The bar it
@@ -7,11 +7,13 @@ is drawn against is WHOOP 5.0 (pod 34.7 x 24 x 10.6 mm, about 26.5 g, 14+ days, 
 A design only: nothing has been built, printed, measured or priced. What is here is a concept brief, a chip
 selection with a power budget, and a CAD model of the pod and its band cradle that checks itself.
 
-![The pod in its band cradle](cad/out/denyut_top.png)
+![The pod in its band cradle](cad/out/thrum_top.png)
 
-![Exploded view of the pod and the cradle](cad/out/denyut_exploded.png)
+![Exploded view of the pod and the cradle](cad/out/thrum_exploded.png)
 
-"Denyut" is Indonesian for pulse. It is a working name; nobody has looked for trademarks.
+Thrum is a working name: a low, steady beat, like a pulse. A search on 11 Dec 2026 (through a search tool) found
+no fitness band or heart-rate wearable called Thrum; there is a relationship app of that name in development
+that reads data from wearables. That was a look, not a clearance. It was called Denyut until that day.
 
 ## Read this first: what is not proven
 

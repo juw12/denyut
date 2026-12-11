@@ -1,4 +1,4 @@
-"""Denyut health band - parametric pod, internals and band cradle (OpenCascade via OCP).
+"""Thrum health band - parametric pod, internals and band cradle (OpenCascade via OCP).
 
 Same method as juw12/pocket-pet clink/cad/build_pet.py (9 Dec 2026).
 
@@ -752,9 +752,9 @@ def print_plan(d, report):
         "resin": d["resin"],
         "layer_height_mm": d["layer_mm"],
         "files": {
-            "denyut_bottom_shell_print.stl": "open side up as saved",
-            "denyut_top_shell_print.stl": "open side up as saved",
-            "denyut_cradle_print.stl": "skin side down as saved",
+            "thrum_bottom_shell_print.stl": "open side up as saved",
+            "thrum_top_shell_print.stl": "open side up as saved",
+            "thrum_cradle_print.stl": "skin side down as saved",
         },
         "orientation": {
             "shells": {"x_rotation_deg": 180 - d["print_tilt_deg"], "meaning": f"inside faces the build platform, tilted {d['print_tilt_deg']:.0f} degrees"},
@@ -869,19 +869,19 @@ def build(params=None, out_dir=None, export=True):
     if export:
         out_dir = Path(out_dir or Path(__file__).parent / "out")
         out_dir.mkdir(parents=True, exist_ok=True)
-        write_stl(bottom, out_dir / "denyut_bottom_shell_print.stl")
-        write_stl(top, out_dir / "denyut_top_shell_print.stl", flip=True)
-        write_stl(cradle, out_dir / "denyut_cradle_print.stl")
+        write_stl(bottom, out_dir / "thrum_bottom_shell_print.stl")
+        write_stl(top, out_dir / "thrum_top_shell_print.stl", flip=True)
+        write_stl(cradle, out_dir / "thrum_cradle_print.stl")
         named = [
             ("bottom_shell", bottom, COLORS["bottom_shell"]),
             ("top_shell", top, COLORS["top_shell"]),
             ("cradle", cradle, COLORS["cradle"]),
         ]
         named += [(name, shape, color_for(name)) for name, shape in parts.items()]
-        write_step(named, out_dir / "denyut_assembly.step")
-        write_step([named[0]], out_dir / "denyut_bottom_shell.step")
-        write_step([named[1]], out_dir / "denyut_top_shell.step")
-        write_step([named[2]], out_dir / "denyut_cradle.step")
+        write_step(named, out_dir / "thrum_assembly.step")
+        write_step([named[0]], out_dir / "thrum_bottom_shell.step")
+        write_step([named[1]], out_dir / "thrum_top_shell.step")
+        write_step([named[2]], out_dir / "thrum_cradle.step")
         (out_dir / "check_report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
         (out_dir / "form3_print_plan.json").write_text(json.dumps(print_plan(d, report), indent=2), encoding="utf-8")
     return d, bottom, top, cradle, parts, report

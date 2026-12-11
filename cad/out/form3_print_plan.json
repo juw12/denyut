@@ -4,9 +4,9 @@
   "resin": "Grey V4",
   "layer_height_mm": 0.05,
   "files": {
-    "denyut_bottom_shell_print.stl": "open side up as saved",
-    "denyut_top_shell_print.stl": "open side up as saved",
-    "denyut_cradle_print.stl": "skin side down as saved"
+    "thrum_bottom_shell_print.stl": "open side up as saved",
+    "thrum_top_shell_print.stl": "open side up as saved",
+    "thrum_cradle_print.stl": "skin side down as saved"
   },
   "orientation": {
     "shells": {

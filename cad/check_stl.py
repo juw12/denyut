@@ -12,9 +12,9 @@ import numpy as np
 
 OUT = Path(__file__).resolve().parent / "out"
 PARTS = {
-    "denyut_bottom_shell_print.stl": "bottom shell",
-    "denyut_top_shell_print.stl": "top shell",
-    "denyut_cradle_print.stl": "cradle",
+    "thrum_bottom_shell_print.stl": "bottom shell",
+    "thrum_top_shell_print.stl": "top shell",
+    "thrum_cradle_print.stl": "cradle",
 }
 
 
