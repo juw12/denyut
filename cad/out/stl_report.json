@@ -1,0 +1,53 @@
+{
+  "pass": true,
+  "files": {
+    "denyut_bottom_shell_print.stl": {
+      "ok": true,
+      "triangles": 2582,
+      "edges_not_shared_by_two": 0,
+      "facing_clashes": 0,
+      "pieces": 1,
+      "size_mm": [
+        34.0,
+        23.0,
+        3.3
+      ],
+      "lowest_z_mm": 0.0,
+      "volume_ml": 0.775,
+      "cad_volume_ml": 0.78,
+      "volume_error_pct": 0.62
+    },
+    "denyut_top_shell_print.stl": {
+      "ok": true,
+      "triangles": 4520,
+      "edges_not_shared_by_two": 0,
+      "facing_clashes": 0,
+      "pieces": 1,
+      "size_mm": [
+        34.0,
+        23.0,
+        6.5
+      ],
+      "lowest_z_mm": 0.0,
+      "volume_ml": 1.073,
+      "cad_volume_ml": 1.07,
+      "volume_error_pct": 0.32
+    },
+    "denyut_cradle_print.stl": {
+      "ok": true,
+      "triangles": 944,
+      "edges_not_shared_by_two": 0,
+      "facing_clashes": 0,
+      "pieces": 1,
+      "size_mm": [
+        44.9,
+        26.3,
+        4.4
+      ],
+      "lowest_z_mm": 0.0,
+      "volume_ml": 1.396,
+      "cad_volume_ml": 1.4,
+      "volume_error_pct": 0.3
+    }
+  }
+}

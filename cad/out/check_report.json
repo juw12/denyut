@@ -1,0 +1,203 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "name": "bottom shell is a valid solid",
+      "ok": true,
+      "detail": "BRepCheck, one body"
+    },
+    {
+      "name": "top shell is a valid solid",
+      "ok": true,
+      "detail": "BRepCheck, one body"
+    },
+    {
+      "name": "cradle is a valid solid",
+      "ok": true,
+      "detail": "BRepCheck, one body"
+    },
+    {
+      "name": "pod envelope within target",
+      "ok": true,
+      "detail": "34.00 x 23.00 x 8.90 mm, target 34.0 x 23.0 x 8.9"
+    },
+    {
+      "name": "no interference between any two solids",
+      "ok": true,
+      "detail": "largest overlap 0.0000 mm3, 114 touching-box pairs cut"
+    },
+    {
+      "name": "all listed clearances meet their minimum",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "parts under the cell fit the height allowed",
+      "ok": true,
+      "detail": "tallest 1.00 of 1.00 mm"
+    },
+    {
+      "name": "window overlaps the floor past every opening >= 0.8",
+      "ok": true,
+      "detail": "smallest overlap 0.99 mm"
+    },
+    {
+      "name": "light barrier between LED and photodiodes >= 1.0",
+      "ok": true,
+      "detail": "X 1.88, Y 1.88 mm"
+    },
+    {
+      "name": "boss wall round the window >= 1.0",
+      "ok": true,
+      "detail": "1.20 mm at the skin face"
+    },
+    {
+      "name": "thinnest wall between cavity and outside >= 0.6",
+      "ok": true,
+      "detail": "0.64 mm"
+    },
+    {
+      "name": "height stack fits the pod",
+      "ok": true,
+      "detail": "stack 8.75 of 8.90 mm, spare 0.15"
+    },
+    {
+      "name": "cell capacity covers 14 days",
+      "ok": true,
+      "detail": "150 mAh at 400 Wh/L (assumed), need 123"
+    },
+    {
+      "name": "cradle flange overlaps the pod shoulder >= 0.2 all round",
+      "ok": true,
+      "detail": "0.25 mm (band tension presses the pod into the skin through this face)"
+    },
+    {
+      "name": "snap bead interference 0.10 to 0.20 per side",
+      "ok": true,
+      "detail": "0.15 mm"
+    },
+    {
+      "name": "pod play in the cradle 0.05 to 0.3",
+      "ok": true,
+      "detail": "0.15 mm between bead and rebate"
+    },
+    {
+      "name": "bead has room in the rebate >= 0.2",
+      "ok": true,
+      "detail": "0.45 mm"
+    },
+    {
+      "name": "pod underside proud of the cradle (sensor stays on the skin)",
+      "ok": true,
+      "detail": "0.10 mm"
+    },
+    {
+      "name": "band fits the slots",
+      "ok": true,
+      "detail": "slot 20.5 x 1.8, band 20.0 x 1.2 mm"
+    },
+    {
+      "name": "mass with band within target",
+      "ok": true,
+      "detail": "14.9 g of 20 g (pod 7.3 g)"
+    },
+    {
+      "name": "Form 3+: every wall >= 0.3 (Formlabs minimum 0.2)",
+      "ok": true,
+      "detail": "thinnest is top shell over the status LEDs, 0.35 mm"
+    },
+    {
+      "name": "Form 3+: every hole and slot >= 0.5",
+      "ok": true,
+      "detail": "smallest is finger slits, 0.60 mm"
+    },
+    {
+      "name": "Form 3+: fits between printed parts >= 0.10 per side",
+      "ok": true,
+      "detail": "tightest is shell joint, 0.10 mm"
+    },
+    {
+      "name": "Form 3+: no sealed void in a printed part (no drain hole needed)",
+      "ok": true,
+      "detail": "sealed voids: 0"
+    },
+    {
+      "name": "Form 3+: parts fit the build volume when tilted",
+      "ok": true,
+      "detail": "longest 44.9 of 145 mm, tallest when tilted 18.7 mm plus supports of 185 mm"
+    },
+    {
+      "name": "Form 3+: spring finger strain <= half of Grey V4 elongation at break",
+      "ok": true,
+      "detail": "2.0 % of 3.0 % allowed, about 9 N per finger (cantilever estimate)"
+    }
+  ],
+  "info": {
+    "pod_mm": [
+      34.0,
+      23.0,
+      8.9
+    ],
+    "cradle_mm": [
+      44.9,
+      26.3,
+      4.4
+    ],
+    "clearances_mm": {
+      "cell to side wall": 0.485,
+      "cell to ceiling (swelling)": 0.45,
+      "cell to haptic actuator": 0.9,
+      "cell to nearest light pipe": 1.5,
+      "haptic actuator to side wall": 0.77,
+      "haptic actuator to ceiling": 3.4,
+      "board edge to side wall": 0.4,
+      "antenna to haptic actuator": 4.562,
+      "antenna to system-on-chip": 0.775,
+      "system-on-chip to nearest light pipe": 1.275,
+      "window to optical parts": 0.2,
+      "charge pin to window": 3.42
+    },
+    "mass_g": {
+      "bottom shell": 0.93,
+      "top shell": 1.29,
+      "window": 0.2,
+      "board": 0.65,
+      "cell": 3.0,
+      "haptic actuator": 1.0,
+      "pins": 0.07,
+      "other parts": 0.15,
+      "cradle": 1.59,
+      "band (assumed)": 6.0
+    },
+    "pod_mass_g": 7.28,
+    "total_mass_g": 14.88,
+    "cell_mah": 149.9,
+    "printed_volume_ml": {
+      "bottom shell": 0.78,
+      "top shell": 1.07,
+      "cradle": 1.4
+    },
+    "printed_walls_mm": {
+      "top shell over the status LEDs": 0.35,
+      "joint tongue": 0.5,
+      "joint skirt": 0.6,
+      "wall above the shoulder": 0.8,
+      "wall at the bottom rebate": 0.6,
+      "light barrier": 1.88,
+      "cradle spring finger": 0.5,
+      "thinnest cavity wall (measured)": 0.64
+    },
+    "printed_fits_mm": {
+      "shell joint": 0.1,
+      "window in its pocket": 0.1,
+      "pod in the cradle": 0.15,
+      "bead to rebate, vertical": 0.15
+    },
+    "snap": {
+      "deflection_mm": 0.15,
+      "length_mm": 2.4,
+      "strain_pct": 1.95,
+      "force_per_finger_n": 9.49
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pass": true,
+  "results": [
+    {
+      "name": "as designed: every check passes",
+      "ok": true,
+      "detail": "26 checks, failed: none"
+    },
+    {
+      "name": "broken on purpose: haptic actuator pushed into the cell",
+      "ok": true,
+      "detail": "failed: ['no interference between any two solids', 'all listed clearances meet their minimum']"
+    },
+    {
+      "name": "broken on purpose: cell 1 mm thicker",
+      "ok": true,
+      "detail": "failed: ['no interference between any two solids', 'all listed clearances meet their minimum', 'height stack fits the pod']"
+    },
+    {
+      "name": "broken on purpose: cell 3 mm longer",
+      "ok": true,
+      "detail": "failed: ['no interference between any two solids', 'all listed clearances meet their minimum']"
+    },
+    {
+      "name": "broken on purpose: photodiodes 1.5 mm further out",
+      "ok": true,
+      "detail": "failed: ['window overlaps the floor past every opening >= 0.8']"
+    },
+    {
+      "name": "broken on purpose: shoulder 0.7 mm deep",
+      "ok": true,
+      "detail": "failed: ['thinnest wall between cavity and outside >= 0.6']"
+    },
+    {
+      "name": "broken on purpose: wall 0.9 mm",
+      "ok": true,
+      "detail": "failed: ['thinnest wall between cavity and outside >= 0.6']"
+    },
+    {
+      "name": "broken on purpose: cradle flange barely on the shoulder",
+      "ok": true,
+      "detail": "failed: ['cradle flange overlaps the pod shoulder >= 0.2 all round']"
+    },
+    {
+      "name": "broken on purpose: shell joint with a 0.02 mm fit",
+      "ok": true,
+      "detail": "failed: ['Form 3+: fits between printed parts >= 0.10 per side']"
+    },
+    {
+      "name": "broken on purpose: top shell 0.15 mm over the status LEDs",
+      "ok": true,
+      "detail": "failed: ['Form 3+: every wall >= 0.3 (Formlabs minimum 0.2)']"
+    },
+    {
+      "name": "broken on purpose: spring finger 1.5 mm thick",
+      "ok": true,
+      "detail": "failed: ['Form 3+: spring finger strain <= half of Grey V4 elongation at break']"
+    },
+    {
+      "name": "broken on purpose: printed in Rigid 10K",
+      "ok": true,
+      "detail": "failed: ['Form 3+: spring finger strain <= half of Rigid 10K elongation at break']"
+    },
+    {
+      "name": "resized pod 36 x 24 x 9.4 with a 4.95 mm cell: rebuilds, sizes follow, checks pass",
+      "ok": true,
+      "detail": "pod [36.0, 24.0, 9.4], cradle [46.9, 27.3, 4.4], cell 166.7 mAh, failed: none"
+    },
+    {
+      "name": "as designed again: identical report",
+      "ok": true,
+      "detail": "PARAMS untouched by the experiments"
+    }
+  ]
+}

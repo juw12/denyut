@@ -1,0 +1,44 @@
+{
+  "status": "plan only: PreForm has not been run on these files",
+  "printer": "Form 3+",
+  "resin": "Grey V4",
+  "layer_height_mm": 0.05,
+  "files": {
+    "denyut_bottom_shell_print.stl": "open side up as saved",
+    "denyut_top_shell_print.stl": "open side up as saved",
+    "denyut_cradle_print.stl": "skin side down as saved"
+  },
+  "orientation": {
+    "shells": {
+      "x_rotation_deg": 145.0,
+      "meaning": "inside faces the build platform, tilted 35 degrees"
+    },
+    "cradle": {
+      "x_rotation_deg": 145.0,
+      "meaning": "flange side faces the build platform, tilted the same"
+    },
+    "why": "an open side facing the resin tank is a suction cup; the pocket pet job of 11 Dec passed PreForm's cup check this way"
+  },
+  "supports": {
+    "method": "automatic, resin defaults",
+    "touchpoint_mm": 0.4,
+    "keep_off": "joint tongue and skirt, shoulder, window pocket, bead faces: move touchpoints off these by hand"
+  },
+  "models_volume_ml": 3.25,
+  "expected_preform_checks": [
+    "undersupported",
+    "minima",
+    "cups",
+    "overlap"
+  ],
+  "after_printing": [
+    "wash and cure as the resin's own settings say before judging any fit",
+    "fits are set to 0.10-0.15 mm per side; measure the first print and change joint_fit, window_fit, pin_fit, cradle_clear",
+    "the cradle's spring fingers need a resin that bends: Grey V4 passes the strain check, Rigid 10K (1 % elongation) does not"
+  ],
+  "not_checked": [
+    "PreForm's own four checks, print time and resin volume with supports",
+    "no part has come back from a printer",
+    "size change after wash and cure"
+  ]
+}
