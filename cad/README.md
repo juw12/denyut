@@ -39,7 +39,11 @@ thinnest wall 0.35 mm, smallest opening 0.6 mm, fits 0.10 to 0.15 mm per side, n
 touchpoints kept off the joint, the shoulder, the window pocket and the beads.
 
 Not Rigid 10K for the cradle: its spring fingers bend 2.0 %, and Rigid 10K breaks at about 1 %.
-PreForm has not been run on these files.
+PreForm 3.66 was run on these files on 12 Dec 2026 (`out/resin_job.json`): Grey V4.1 (the only Grey
+it offers for the Form 3+), 0.05 mm, X 145, automatic supports with 0.4 mm touchpoints. All four
+checks pass, 3 h 20 min, 16.83 mL with supports and rafts (models 3.29 mL), 453 touchpoints.
+The touchpoints sit along the open rims (joint tongue, skirt edge) and inside; they were not
+moved by hand. Nothing was sent to the printer.
 
 Axes: X length, Y width, Z up from the skin; Z = 0 is the skin face of the window.
 
