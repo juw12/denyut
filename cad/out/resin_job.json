@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-12",
+ "software": "PreForm 3.66.0.679",
+ "printer": "Form 3+",
+ "resin": "Grey V4.1",
+ "resin_note": "this PreForm offers only Grey V4.1 for the Form 3+, not Grey V4",
+ "layer_height_mm": 0.05,
+ "parts": {
+  "thrum_bottom_shell_print": 1,
+  "thrum_top_shell_print": 1,
+  "thrum_cradle_print": 1
+ },
+ "orientation": {
+  "x_rotation_deg": 145,
+  "meaning": "inside faces the build platform, tilted 35 degrees; same angle for the cradle"
+ },
+ "supports": {
+  "method": "automatic, resin defaults (density 0.74, internal supports allowed)",
+  "touchpoint_mm": 0.4,
+  "touchpoints": 453,
+  "layout": "layout all",
+  "moved_by_hand": "none",
+  "where": "seen from below: touchpoints run along the open rim of all three parts (the bottom shell's joint tongue, the top shell's skirt edge, the cradle's flange side) and across the inside faces; the plan's keep-off surfaces were not cleared by hand"
+ },
+ "print_time": "3h 20m",
+ "print_time_s": 12000,
+ "layers": 504,
+ "volume_ml": {
+  "with_supports_and_rafts": 16.83,
+  "models_only": 3.29,
+  "supports": 5.63,
+  "rafts": 7.91
+ },
+ "preform_checks": {
+  "undersupported": "pass",
+  "minima": "pass",
+  "cups": "pass",
+  "overlap": "pass"
+ },
+ "before_supports": {
+  "undersupported": "3 models flagged",
+  "minima": "2 models flagged",
+  "cups": "pass",
+  "overlap": "pass"
+ },
+ "as_loaded_warning": "PreForm said damaged models were found and repaired them; it does not say which. The three STL files check closed, one piece, no open edges (1073.4 / 775.1 / 1395.8 mm3)",
+ "not_checked": [
+  "touchpoints were not moved off the joint tongue, skirt, shoulder, window pocket or beads",
+  "touchpoint count per part",
+  "no part has come back from the printer",
+  "size change after wash and cure",
+  "the printer was offline with a Rigid 10K cartridge and tank loaded, so PreForm shows a material mismatch"
+ ],
+ "limits": "a PreForm estimate with the printer offline; nothing was sent to the printer; the .form file is kept on the ASUS, not here"
+}
