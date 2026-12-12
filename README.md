@@ -26,9 +26,10 @@ that reads data from wearables. That was a look, not a clearance. It was called 
 - **One datasheet was not read.** The optical front end's figures (MAX86176) are from its product page; the
   manufacturer's site refused the datasheet download.
 - **The price is uncosted.** 149 USD once is a target. No part has been priced.
-- **Drawn for the Formlabs Form 3+, not yet through PreForm.** The three printed parts pass this project's own
-  checks against Formlabs' published design numbers. PreForm, which places supports and finds suction cups, has
-  not seen them. Until it has, "printable" is a claim, not a result.
+- **Through PreForm, not printed.** On 12 Dec 2026 PreForm 3.66 took the three print files for the Form 3+ in
+  Grey V4.1 at 0.05 mm with automatic supports: its four checks pass, 3 h 20 min, 16.83 mL with supports and
+  rafts (`cad/out/resin_job.json`). The 453 touchpoints were not moved by hand and run along the rims that must
+  mate, so those marks need sanding flush before the shells close. Nothing has been printed.
 - **The model is a fit model.** The pod and cradle are flat, not curved to an arm. One window covers the LED
   and the photodiodes, so light can leak through the glass from one to the other. Sealing, the charge puck and
   moulding draft are not modelled. Sizes marked ASSUMED in `cad/build_band.py` are guesses.
@@ -113,7 +114,7 @@ Run it:
 ## Next
 
 1. Measure LED current and on-time on a MAX86176 evaluation kit on an upper arm: it decides battery life.
-2. Run the three print files through PreForm and print a fit model.
+2. Print a fit model. PreForm has passed the three files (`cad/out/resin_job.json`).
 3. Choose the flash, the boost converter and the haptic actuator, and price every part.
 4. Schematic and board layout.
 
